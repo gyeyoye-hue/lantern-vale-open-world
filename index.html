@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Vale — an open-world lantern adventure</title>
+<meta name="description" content="Cross a whole vale on foot or by glider-cart, kindle six landmarks, follow the route, collect stars and light the night.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: linear-gradient(180deg, #7ec8e3 0%, #bfe7f5 55%, #79c25f 130%);
+    display: grid; place-items: center;
+    font-family: system-ui, sans-serif;
+  }
+  #frame {
+    border-radius: 18px; overflow: hidden;
+    box-shadow: 0 24px 70px rgba(16, 42, 74, 0.45), 0 0 0 4px rgba(255, 243, 214, 0.85);
+    line-height: 0;
+  }
+  canvas { display: block; background: #79c25f; }
+</style>
+</head>
+<body>
+<div id="frame"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
